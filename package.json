@@ -1,0 +1,16 @@
+{
+  "name": "yanzike-natural-conditions-homework",
+  "version": "1.0.0",
+  "description": "八年级地理农业专题：任务一 自然密码——燕子窠自然条件对茶叶种植的影响",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.3"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
